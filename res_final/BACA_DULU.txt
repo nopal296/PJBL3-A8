@@ -1,0 +1,13 @@
+RES_FINAL - hasil akhir Inverted Pendulum v4
+
+laporan/Laporan_Pendulum_V4.docx   laporan Word (9 halaman, dengan gambar respons simulasi)
+data/respons_dan_setpoint.csv      deret waktu 50 Hz: setpoint & respons theta dan x, duty, u (simulasi)
+data/analisis_respons.csv          metrik per skenario dan model (theta rms, galat x, periode osilasi, dst)
+gambar/                            grafik respons simulasi dan tampilan dashboard (PNG)
+simulink/                          model nonlinear (pendulum_v4_sim.slx) dan linear (pendulum_tf_sim.slx)
+                                   + skrip run_pendulum_sim.m, plant_tf.m, run_tf_sim.m, pendulum_params.m
+                                   langkah penurunan model: simulink/README_simulink.md
+README.md                          panduan firmware dan protokol serial
+
+Catatan: semua data respons berasal dari SIMULASI. Rekaman respons dari alat nyata belum ada.
+Cara pakai Simulink: buka MATLAB di folder simulink, lalu ketik run_pendulum_sim (atau plant_tf, run_tf_sim).
