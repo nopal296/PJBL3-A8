@@ -1,4 +1,4 @@
-# Inverted Pendulum PJBL – Firmware v4 (ESP32)
+# Inverted Pendulum PJBL – Firmware (ESP32)
 
 Firmware kendali **inverted pendulum di atas cart** (motor DC + rel) dengan state feedback 200 Hz, ditambah dashboard web (Web Serial) untuk memantau dan mengatur gain.
 
